@@ -503,7 +503,6 @@
 	var/datum/status_effect/cyborg_sentry/sentry_effect = has_status_effect(/datum/status_effect/cyborg_sentry)
 	if(sentry_effect?.shield_overlay)
 		add_overlay(sentry_effect.shield_overlay)
-	update_appearance(UPDATE_OVERLAYS)
 
 /mob/living/silicon/robot/proc/self_destruct(mob/user)
 	var/turf/groundzero = get_turf(src)
